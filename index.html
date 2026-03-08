@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Lissette ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- PRIMERA CARTA -->
+
+<div class="cartaInicial" id="cartaInicial">
+
+<h1>💌 Para mi amor 💌</h1>
+
+<p>
+Mi amor ❤️, perdón si en algún momento pensaste que me había olvidado de decirte
+<b>Feliz Día de la Mujer</b> 🌹.
+</p>
+
+<p>
+La verdad es que tú eres una de las personas más importantes de mi vida 💖.
+Eres mi alegría, mi paz y mi mayor regalo 🥰.
+</p>
+
+<p>
+Te amo con todo mi corazón ❤️‍🔥, más de lo que las palabras pueden explicar.
+Gracias por estar a mi lado, por tu amor, tu ternura y por acompañarme en cada paso de mi vida 💕.
+</p>
+
+<p>
+Hoy quiero recordarte lo especial que eres para mí 🌷.
+</p>
+
+<button onclick="continuar()">Continuar ❤️</button>
+
+</div>
+
+
+<!-- PAGINA PRINCIPAL -->
+
+<div class="container" id="contenido" style="display:none;">
+
+<h1>💜🌹 Feliz Día de la Mujer 🌹💜</h1>
+
+<h2>Lissette Fernanda Arévalo Goya 👑💖</h2>
+
+<p class="intro">
+Presiona el botón para abrir mi corazón ❤️
+</p>
+
+<button onclick="mostrarMensaje()">Abrir carta de amor 💌</button>
+
+<div class="mensaje" id="mensaje">
+
+<p>
+Mi mamosita bella 💖, mi corazoncito amoroso 💕, hoy quiero recordarte lo mucho que te amo ❤️.  
+Eres todo para mí, mi vida 🥰. Gracias por acompañarme en cada momento de mi vida.
+</p>
+
+<p>
+Te amo con todo mi corazón 💓, cosita preciosa 🌹.  
+Gracias por darme tu cariño 🤗, tu comprensión 💗, tu ternura 💕 y tu paciencia infinita 💖.
+</p>
+
+<p>
+Mi reina preciosa 👑, mi corazoncito bello 💘, gracias por estar siempre conmigo 🤍.  
+Tu amor ilumina mi vida ✨ y hace cada día más especial 🌷.
+</p>
+
+<p>
+Te amo mucho, mi niña hermosa 🥰💖.  
+Te amo con todo mi corazón ❤️‍🔥, más de lo que te imaginas 💞.
+</p>
+
+<p>
+Espero que tengas un hermoso y feliz Día de la Mujer 🌸🌷💐.
+</p>
+
+<p class="firma">
+Te amo muchísimo ❤️  
+<b>Lissette Fernanda Arévalo Goya</b> 💖👑🌹
+</p>
+
+<div class="galeria">
+
+<img src="imagen1.jpeg" class="foto">
+<img src="imagen2.jpeg" class="foto">
+<img src="imagen3.jpeg" class="foto">
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function continuar(){
+
+document.getElementById("cartaInicial").style.display="none";
+document.getElementById("contenido").style.display="block";
+
+}
+
+function mostrarMensaje(){
+
+document.getElementById("mensaje").style.display="block";
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},4000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
